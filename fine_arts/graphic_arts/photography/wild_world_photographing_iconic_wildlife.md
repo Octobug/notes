@@ -23,6 +23,10 @@
       - [What else might I see?](#what-else-might-i-see)
   - [Elephant](#elephant)
     - [Lying on the ground with elephants towering above me](#lying-on-the-ground-with-elephants-towering-above-me)
+      - [Herd around a watering hold](#herd-around-a-watering-hold)
+      - [Flamingos flock](#flamingos-flock)
+      - [Photographic tip: Get Low](#photographic-tip-get-low)
+    - [Matriarch](#matriarch)
 
 ## Tiger
 
@@ -42,7 +46,7 @@
 
 💡 Photographic tip: Communicate!
 
-- The necessary manoeuvring of the vehicle for tiger photography requires
+- The necessary manoeuvering of the vehicle for tiger photography requires
   excellent communication between you and the guide and driver.
 - To photograph tigers, it's not always good as close as possible.
 
@@ -146,3 +150,15 @@ A low vehicle, like a Jeep, is best for photography.
 
 The calf often stays close to its mother, either to one side or or under its
 mother's legs. Use these legs to frame to calf.
+
+#### Herd around a watering hold
+
+- 📍 Mashatu, Northern Tuli Game Reserve, Botswana
+
+#### Flamingos flock
+
+- 📍 Kitirua Conservancy, Amboseli, Kenya
+
+#### Photographic tip: Get Low
+
+### Matriarch
