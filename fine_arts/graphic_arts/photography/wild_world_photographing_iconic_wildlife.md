@@ -162,3 +162,7 @@ mother's legs. Use these legs to frame to calf.
 #### Photographic tip: Get Low
 
 ### Matriarch
+
+- 📍 Kitirua Conservancy, Amboseli, Kenya
+- 📍 Etosha National Park, Namibia
+- 📍 South Luangwa National Park, Zambia
