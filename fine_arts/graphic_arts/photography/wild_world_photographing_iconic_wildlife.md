@@ -27,6 +27,10 @@
       - [Flamingos flock](#flamingos-flock)
       - [Photographic tip: Get Low](#photographic-tip-get-low)
     - [Matriarch](#matriarch)
+    - [None of the bushes is walking](#none-of-the-bushes-is-walking)
+      - [Photographic tip - Support matters](#photographic-tip---support-matters)
+      - [Organizational tip - Dedicated vehicle](#organizational-tip---dedicated-vehicle)
+    - [Planning your ultimate elephant safari](#planning-your-ultimate-elephant-safari)
 
 ## Tiger
 
@@ -166,3 +170,21 @@ mother's legs. Use these legs to frame to calf.
 - 📍 Kitirua Conservancy, Amboseli, Kenya
 - 📍 Etosha National Park, Namibia
 - 📍 South Luangwa National Park, Zambia
+
+### None of the bushes is walking
+
+- 📍 Kitirua Conservancy, Amboseli, Kenya
+
+#### Photographic tip - Support matters
+
+- Handheld if in good light
+- Beanbag if on the vehicle
+- Monopod if you don't have a beanbag
+- Tripod if you're in a hide
+
+#### Organizational tip - Dedicated vehicle
+
+- The needs of tourists may not be the same with photographers
+- 📍 South Luangwa National Park, Zambia
+
+### Planning your ultimate elephant safari
