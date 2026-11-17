@@ -12,14 +12,14 @@
     - [Eye contact with a tiger](#eye-contact-with-a-tiger)
     - [Optimism prevailed](#optimism-prevailed)
     - [Planning your ultimate tiger safari](#planning-your-ultimate-tiger-safari)
-      - [Where to go?](#where-to-go)
+      - [Tiger: Where to go?](#tiger-where-to-go)
       - [Does the reserve have a route system?](#does-the-reserve-have-a-route-system)
       - [Does the reserve have a zone system?](#does-the-reserve-have-a-zone-system)
       - [What are the entry and exit times to the reserve?](#what-are-the-entry-and-exit-times-to-the-reserve)
       - [How many vehicles are there likely to be at a sighting?](#how-many-vehicles-are-there-likely-to-be-at-a-sighting)
       - [What type of vehicles are available, and how many passengers will be in each?](#what-type-of-vehicles-are-available-and-how-many-passengers-will-be-in-each)
-      - [When to visit?](#when-to-visit)
-      - [Recommendation summary](#recommendation-summary)
+      - [Tiger: When to visit?](#tiger-when-to-visit)
+      - [Tiger: Recommendation summary](#tiger-recommendation-summary)
       - [What else might I see?](#what-else-might-i-see)
   - [Elephant](#elephant)
     - [Lying on the ground with elephants towering above me](#lying-on-the-ground-with-elephants-towering-above-me)
@@ -31,6 +31,9 @@
       - [Photographic tip - Support matters](#photographic-tip---support-matters)
       - [Organizational tip - Dedicated vehicle](#organizational-tip---dedicated-vehicle)
     - [Planning your ultimate elephant safari](#planning-your-ultimate-elephant-safari)
+      - [Elephant: Where to go?](#elephant-where-to-go)
+      - [Elephant: Recommendation summary](#elephant-recommendation-summary)
+  - [Grizzlies](#grizzlies)
 
 ## Tiger
 
@@ -78,7 +81,7 @@
 
 ### Planning your ultimate tiger safari
 
-#### Where to go?
+#### Tiger: Where to go?
 
 - Tiger reserves in India are small.
 - Nothing promised.
@@ -105,7 +108,7 @@ Quite a lot.
 
 A low vehicle, like a Jeep, is best for photography.
 
-#### When to visit?
+#### Tiger: When to visit?
 
 - Oct./Nov.
   - Tiger spotting: `difficult`
@@ -120,7 +123,7 @@ A low vehicle, like a Jeep, is best for photography.
   - Tiger spotting: `easiest`
   - Comfort: `uncomfortable`
 
-#### Recommendation summary
+#### Tiger: Recommendation summary
 
 - **Reserve**: Ranthambore Tiger Reserve, Rajasthan, India.
 - **Best time to visit**: April and May.
@@ -188,3 +191,19 @@ mother's legs. Use these legs to frame to calf.
 - 📍 South Luangwa National Park, Zambia
 
 ### Planning your ultimate elephant safari
+
+#### Elephant: Where to go?
+
+- Kenya, Zambia, Namibia, and Botswana
+- 📍 Kitirua Conservancy, Amboseli, Kenya ⭐️
+
+#### Elephant: Recommendation summary
+
+- 📍 Elewana Tortilis Camp, Amboseli, Kenya
+- ⌚️ Best time: February to March or August to October for dusty shots, and November for interesting cloudy skies
+- How to get there: Fly to Nairobi and then by light aircraft to Amboseli airstrip
+- Access: Kitirua Conservancy for low camera angle shots of herds of elephants
+- Duration: 5-7 days
+- How to book: through a specialist wildlife travel agency
+
+## Grizzlies
