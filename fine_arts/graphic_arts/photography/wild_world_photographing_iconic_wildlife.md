@@ -34,6 +34,8 @@
       - [Elephant: Where to go?](#elephant-where-to-go)
       - [Elephant: Recommendation summary](#elephant-recommendation-summary)
   - [Grizzlies](#grizzlies)
+    - ['Your job is not to touch any of the controls'](#your-job-is-not-to-touch-any-of-the-controls)
+    - [D-Day style landing craft](#d-day-style-landing-craft)
 
 ## Tiger
 
@@ -207,3 +209,10 @@ mother's legs. Use these legs to frame to calf.
 - How to book: through a specialist wildlife travel agency
 
 ## Grizzlies
+
+### 'Your job is not to touch any of the controls'
+
+### D-Day style landing craft
+
+- 📍 Lake Clark National Park, Alaska, USA
+- 📍 Katmai National Park, Alaska, USA
