@@ -25,7 +25,7 @@
     - [Lying on the ground with elephants towering above me](#lying-on-the-ground-with-elephants-towering-above-me)
       - [Herd around a watering hold](#herd-around-a-watering-hold)
       - [Flamingos flock](#flamingos-flock)
-      - [Photographic tip: Get Low](#photographic-tip-get-low)
+      - [Elephant: Photographic tip: Get Low](#elephant-photographic-tip-get-low)
     - [Matriarch](#matriarch)
     - [None of the bushes is walking](#none-of-the-bushes-is-walking)
       - [Photographic tip - Support matters](#photographic-tip---support-matters)
@@ -36,6 +36,8 @@
   - [Grizzlies](#grizzlies)
     - ['Your job is not to touch any of the controls'](#your-job-is-not-to-touch-any-of-the-controls)
     - [D-Day style landing craft](#d-day-style-landing-craft)
+      - [Grizzlies: Photographic tip: Get Low](#grizzlies-photographic-tip-get-low)
+    - [Orange Dawn](#orange-dawn)
 
 ## Tiger
 
@@ -168,7 +170,7 @@ mother's legs. Use these legs to frame to calf.
 
 - 📍 Kitirua Conservancy, Amboseli, Kenya
 
-#### Photographic tip: Get Low
+#### Elephant: Photographic tip: Get Low
 
 ### Matriarch
 
@@ -212,7 +214,13 @@ mother's legs. Use these legs to frame to calf.
 
 ### 'Your job is not to touch any of the controls'
 
-### D-Day style landing craft
-
 - 📍 Lake Clark National Park, Alaska, USA
 - 📍 Katmai National Park, Alaska, USA
+
+### D-Day style landing craft
+
+- 📍 Katmai National Park, Alaska, USA
+
+#### Grizzlies: Photographic tip: Get Low
+
+### Orange Dawn
