@@ -1,4 +1,5 @@
 const LANG = {
+  AMAZIGH_ALGERIAN: 'Algerian Amazigh',
   ARABIC: 'Arabic',
   BENGALI: 'Bengali',
   BULGARIAN: 'Bulgarian',
@@ -9,6 +10,7 @@ const LANG = {
   DUTCH: 'Dutch',
   ENGLISH: 'English',
   FARSI: 'Farsi',
+  FILIPINO: 'Filipino',
   FINNISH: 'Finnish',
   FRENCH: 'French',
   GERMAN: 'German',
@@ -20,8 +22,10 @@ const LANG = {
   ITALIAN: 'Italian',
   JAPANESE: 'Japanese',
   JAVANESE: 'Javanese',
+  KAZAKH: 'Kazakh',
   KOREAN: 'Korean',
-  MALAY_INDONESIAN: 'Malay-Indonesian',
+  MALAY_INDONESIAN: 'Indonesian Malay',
+  MALAY_MALAYSIAN: 'Malaysian Malay',
   NORWEGIAN: 'Norwegian',
   PERSIAN: 'Persian',
   POLISH: 'Polish',
@@ -40,7 +44,9 @@ const LANG = {
   THAI: 'Thai',
   TURKISH: 'Turkish',
   UKRAINIAN: 'Ukrainian',
+  URDU: 'Urdu',
   VIETNAMESE: 'Vietnamese',
+  ZULU: 'Zulu',
 };
 
 const NORMALIZATION = 10;
@@ -102,60 +108,6 @@ function rankByLangGDP() {
   reversalScore(langs, 3);
 }
 
-function rankByNationGDP() {
-  // https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-  const langs = [
-    // 01-10
-    LANG.ENGLISH, // United States
-    LANG.CHINESE, // PRC
-    LANG.GERMAN, // Germany
-    LANG.JAPANESE, // Japan
-    LANG.ENGLISH, // United Kingdom
-    [LANG.HINDI, LANG.ENGLISH], // India
-    LANG.FRENCH, // France
-    LANG.ITALIAN, // Italy
-    LANG.RUSSIAN, // Russia
-    LANG.PORTUGUESE, // Brazil
-    // 11-20
-    [LANG.ENGLISH, LANG.FRENCH], // Canada
-    LANG.ENGLISH, // Australia
-    LANG.SPANISH, // Mexico
-    LANG.SPANISH, // Spain
-    LANG.KOREAN, // South Korea
-    LANG.TURKISH, // Turkey
-    LANG.MALAY_INDONESIAN, // Indonesia
-    LANG.DUTCH, // Netherlands
-    LANG.ARABIC, // Saudi Arabia
-    [LANG.GERMAN, LANG.FRENCH, LANG.ITALIAN, LANG.ROMANSH], // Switzerland
-    // 21-30
-    LANG.POLISH, // Poland
-    LANG.CHINESE, // ROC
-    [LANG.IRISH, LANG.ENGLISH], // Ireland
-    [LANG.DUTCH, LANG.FRENCH, LANG.GERMAN], // Belgium
-    LANG.SWEDISH, // Sweden
-    LANG.HEBREW, // Israel
-    LANG.SPANISH, // Argentina
-    [LANG.ENGLISH, LANG.MALAY_INDONESIAN, LANG.CHINESE, LANG.TAMIL], // Singapore
-    LANG.GERMAN, // Austria
-    LANG.ARABIC, // United Arab Emirates
-    // 31-
-    [LANG.NORWEGIAN, LANG.SAMI], // Norway
-    LANG.THAI, // Thailand
-  ];
-
-  langs.slice().reverse().forEach((langItems, index) => {
-    if (!(langItems instanceof Array)) {
-      langItems = [langItems];
-    }
-
-    const score = (index + 1) * NORMALIZATION / langs.length;
-    const weight = 2;
-    for (const lang of langItems) {
-      updateScore(lang, score / langItems.length * weight);
-    }
-  });
-}
-
 function rankByDuolingoTop10() {
   // https://blog.duolingo.com/2025-duolingo-language-report/
   const langs = [
@@ -172,6 +124,82 @@ function rankByDuolingoTop10() {
   ];
 
   reversalScore(langs, 2);
+}
+
+function rankByNationRegionGDP() {
+  // https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+  const langs = [
+    // 01-10
+    LANG.ENGLISH, // United States
+    LANG.CHINESE, // PRC
+    LANG.GERMAN, // Germany
+    LANG.JAPANESE, // Japan
+    LANG.ENGLISH, // United Kingdom
+    [LANG.HINDI, LANG.ENGLISH], // India
+    LANG.FRENCH, // France
+    LANG.RUSSIAN, // Russia
+    LANG.ITALIAN, // Italy
+    LANG.PORTUGUESE, // Brazil
+    // 11-20
+    [LANG.ENGLISH, LANG.FRENCH], // Canada
+    LANG.KOREAN, // South Korea
+    LANG.SPANISH, // Mexico
+    LANG.ENGLISH, // Australia
+    LANG.SPANISH, // Spain
+    LANG.TURKISH, // Turkey
+    LANG.MALAY_INDONESIAN, // Indonesia
+    LANG.DUTCH, // Netherlands
+    LANG.ARABIC, // Saudi Arabia
+    [LANG.GERMAN, LANG.FRENCH, LANG.ITALIAN, LANG.ROMANSH], // Switzerland
+    // 21-30
+    LANG.POLISH, // Poland
+    LANG.CHINESE, // ROC
+    [LANG.DUTCH, LANG.FRENCH, LANG.GERMAN], // Belgium
+    LANG.SPANISH, // Argentina
+    LANG.HEBREW, // Israel
+    LANG.SWEDISH, // Sweden
+    [LANG.IRISH, LANG.ENGLISH], // Ireland
+    [LANG.ENGLISH, LANG.MALAY_INDONESIAN, LANG.CHINESE, LANG.TAMIL], // Singapore
+    LANG.ARABIC, // United Arab Emirates
+    [LANG.NORWEGIAN, LANG.SAMI], // Norway
+    LANG.GERMAN, // Austria
+    // 31-40
+    LANG.THAI, // Thailand
+    LANG.SPANISH, // Colombia
+    LANG.MALAY_MALAYSIAN, // Malaysia
+    LANG.VIETNAMESE, // Vietnam
+    LANG.BENGALI, // Bangladesh
+    [LANG.FILIPINO, LANG.ENGLISH], // Philippines
+    [LANG.DANISH, LANG.GERMAN], // Denmark
+    [LANG.ZULU, LANG.ENGLISH], // South Africa
+    LANG.ROMANIAN, // Romania
+    [LANG.CHINESE, LANG.ENGLISH], // Hong Kong
+    LANG.URDU, // Pakistan
+    // 41-50
+    LANG.ARABIC, // Egypt
+    LANG.CZECH, // Czech Republic
+    LANG.SPANISH, // Chile
+    LANG.SPANISH, // Peru
+    [LANG.KAZAKH, LANG.RUSSIAN], // Kazakhstan
+    LANG.ENGLISH, // Nigeria
+    LANG.PORTUGUESE, // Portugal
+    [LANG.FINNISH, LANG.SWEDISH], // Finland
+    [LANG.ARABIC, LANG.AMAZIGH_ALGERIAN], // Algeria
+    LANG.PERSIAN, // Iran
+  ];
+
+  langs.slice().reverse().forEach((langItems, index) => {
+    if (!(langItems instanceof Array)) {
+      langItems = [langItems];
+    }
+
+    // 1/sqrt(m) keeps multilingual countries sublinearly diluted
+    const score = (index + 1) * NORMALIZATION / langs.length;
+    const weight = 1;
+    for (const lang of langItems) {
+      updateScore(lang, score / Math.sqrt(langItems.length) * weight);
+    }
+  });
 }
 
 function rankByInternetLanguages() {
@@ -217,8 +245,8 @@ function rankByInternetLanguages() {
 
 function main() {
   rankByLangGDP();
-  rankByNationGDP();
   rankByDuolingoTop10();
+  rankByNationRegionGDP();
   rankByInternetLanguages();
 
   const sorted = Object.entries(scores).sort((a, b) => {
