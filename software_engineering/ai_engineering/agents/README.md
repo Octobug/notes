@@ -3,8 +3,14 @@
 ## Agentic Loop
 
 An agentic loop is a computational pattern where an agent continuously
-interacts with its environment through a cycle of perception, planning, and
-action.
+interacts with its environment through a cycle of **perception**, **planning**, and
+**action**.
+
+The continuous agentic loop moves through four primary phases: **Explore**, **Plan**, **Implement**, and **Verify**. It begins by indexing your local codebase and reading persistent instructions from your `AGENT.md` file to align with your project's specific standards. When you issue a prompt, It uses its suite of built-in tools to research the files (Explore), proposes a detailed step-by-step strategy for the change (Plan), and—upon your approval—executes the modifications using file-editing and shell tools (Implement). The cycle concludes by running your defined test suites or linters (Verify) to ensure no regressions were introduced, often utilizing MCP servers to sync the final results with external platforms like GitHub or Jira.
+
+### Interactive mode
+
+REPL (Read-Eval-Print Loop)
 
 ## MCP
 
